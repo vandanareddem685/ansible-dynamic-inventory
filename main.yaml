@@ -3,3 +3,7 @@
   tasks:
   - name: ping the server
     ping:
+
+  - name: print 5
+    debug:
+      msg: "Hi"
