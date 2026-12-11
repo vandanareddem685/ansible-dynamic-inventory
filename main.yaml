@@ -7,3 +7,13 @@
   - name: print 5
     debug:
       msg: "Hi"
+
+  - name: install nginx
+    dnf:
+      name: nginx
+      state: present
+
+  - name: state and enable nginx
+    service:
+      name: nginx
+      state: started
